@@ -703,6 +703,78 @@
       margin: 8px 0 !important;
     }
 
+    
+    /* Urgent New-Addendum Styles */
+    .new-pill {
+      background: #7C3AED;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+    .prob-card.is-new {
+      border: 1.5px solid #8B5CF6;
+      box-shadow: 0 3px 14px rgba(124, 58, 237, 0.10);
+    }
+    .urgent-banner {
+      background: linear-gradient(135deg, var(--indigo-soft), var(--rose-soft));
+      border: 2px solid #7C3AED;
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow);
+    }
+    .urgent-banner h2 {
+      margin: 0 0 4px;
+      font-size: 16.5px;
+      font-weight: 900;
+      color: var(--ink);
+    }
+    .urgent-banner p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+    .urgent-cta {
+      background: #7C3AED;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 9px 15px;
+      font-size: 13.5px;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .urgent-cta:hover { filter: brightness(1.08); }
+    .filter-pill.pill-new {
+      border-color: #8B5CF6;
+      color: #7C3AED;
+      background: var(--indigo-soft);
+    }
+    .filter-pill.pill-new.active {
+      background: #7C3AED;
+      border-color: #7C3AED;
+      color: #fff;
+    }
+    .overlap-note {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #7C3AED;
+      background: var(--indigo-soft);
+      padding: 2px 9px;
+      border-radius: 6px;
+    }
+
     /* Responsive */
     @media (max-width: 780px) {
       .hero-grid { grid-template-columns: 1fr; }
@@ -768,8 +840,8 @@
         <h1>訊號與系統 一站式複習中心</h1>
       </div>
       <div class="topbar-tools">
-        <div class="progress-chip" title="全範圍 48 題掌握進度（自動存檔於本機）">
-          <span>總進度 <b id="total-done-txt">0 / 48</b></span>
+        <div class="progress-chip" title="全範圍 53 題掌握進度（自動存檔於本機）">
+          <span>總進度 <b id="total-done-txt">0 / 53</b></span>
           <div class="mini-bar"><span id="total-done-bar"></span></div>
         </div>
         <button type="button" class="icon-btn" id="theme-toggle">🌙 深色</button>
@@ -778,9 +850,9 @@
     </div>
     <nav class="nav-tabs" role="tablist">
       <button type="button" class="tab-btn active" data-tab="plan">📅 複習計畫</button>
-      <button type="button" class="tab-btn" data-tab="part1">📐 Ch. 9 &amp; 10 <span class="tab-count">21</span></button>
+      <button type="button" class="tab-btn" data-tab="part1">📐 Ch. 9 &amp; 10 <span class="tab-count">26</span></button>
       <button type="button" class="tab-btn" data-tab="part2">🌊 Ch. 5, 6 &amp; 7 <span class="tab-count">27</span></button>
-      <button type="button" class="tab-btn" data-tab="mock">⏱️ 週四模擬考 <span class="tab-count">9 題</span></button>
+      <button type="button" class="tab-btn" data-tab="mock">⏱️ 週四模擬考 <span class="tab-count">10 題</span></button>
       <button type="button" class="tab-btn" data-tab="cheatsheet">⚡ 考前掃雷表</button>
     </nav>
   </div>
@@ -790,6 +862,15 @@
 
   <!-- ==================== TAB 1: PLAN ==================== -->
   <section id="tab-plan" class="tab-panel active">
+    
+    <div class="urgent-banner">
+      <div>
+        <h2>🚨 緊急加料｜2026-12-17 新範圍（5 題未練過，優先手寫！）</h2>
+        <p>前面作業都寫過了，考前直接<strong>去蕪存菁</strong>：先手寫全新的 <b>10.31</b>（極零反建）、<b>10.33</b>（複數極點部分分式）、<b>10.34</b>（費氏穩定 ROC 切換）與 <b>10.44(c)</b>（$x[2n]$ 推導）；<b>10.30</b> 與 9.26 重疊、<b>10.44(a)(b)</b> 與 5.11/6.40 重疊，口算掃過即可！</p>
+      </div>
+      <button type="button" class="urgent-cta jump-btn" data-jump="part1" data-filter="new">🆕 直攻這 5 題新題 →</button>
+    </div>
+
     <div class="hero-grid">
       <div class="plan-card">
         <div>
@@ -798,7 +879,7 @@
           <p>合併打通 s-平面與 z-平面的 ROC 規則、極零點對消、假分式長除與雙法部分分式，穩拿計算大題。</p>
         </div>
         <div class="plan-meta">
-          <span>建議 3.5 hr｜21 題全收錄</span>
+          <span>含 5 題新加料｜共 26 題</span>
           <button type="button" class="jump-btn" data-jump="part1" data-filter="core">直攻必寫題 →</button>
         </div>
       </div>
@@ -819,10 +900,10 @@
         <div>
           <div class="plan-time">Phase 3｜週四早上 08:30–11:30</div>
           <h2>80 分鐘閉卷模擬考 + 掃雷修補</h2>
-          <p>08:30–09:50 計時閉卷手寫 9 題精華（滿分 100），10:00 後只重算錯題並掃描 6 大高頻陷阱。</p>
+          <p>08:30–09:50 計時閉卷手寫 10 題精華（含 10.31/33/34/44 新題，滿分 100），10:00 後修補錯題並掃雷。</p>
         </div>
         <div class="plan-meta">
-          <span>9 題 100 分｜含計時與 PDF 留白</span>
+          <span>10 題 100 分｜已納入新範圍</span>
           <button type="button" class="jump-btn" data-jump="mock">前往模擬考 →</button>
         </div>
       </div>
@@ -833,7 +914,7 @@
       <div class="ch-stat"><div class="ch-stat-top"><span>Ch. 6 濾波</span><span id="stat-6">0/7</span></div><div class="ch-stat-bar"><span id="bar-6"></span></div></div>
       <div class="ch-stat"><div class="ch-stat-top"><span>Ch. 7 取樣</span><span id="stat-7">0/8</span></div><div class="ch-stat-bar"><span id="bar-7"></span></div></div>
       <div class="ch-stat"><div class="ch-stat-top"><span>Ch. 9 拉氏</span><span id="stat-9">0/14</span></div><div class="ch-stat-bar"><span id="bar-9"></span></div></div>
-      <div class="ch-stat"><div class="ch-stat-top"><span>Ch. 10 Z 轉換</span><span id="stat-10">0/7</span></div><div class="ch-stat-bar"><span id="bar-10"></span></div></div>
+      <div class="ch-stat"><div class="ch-stat-top"><span>Ch. 10 Z 轉換</span><span id="stat-10">0/12</span></div><div class="ch-stat-bar"><span id="bar-10"></span></div></div>
     </div>
 
     <div class="visual-card">
@@ -929,7 +1010,8 @@
   <section id="tab-part1" class="tab-panel">
     <div class="filter-bar" data-scope="p1">
       <div class="pill-group">
-        <button type="button" class="filter-pill active" data-filter="all">全部 (21)</button>
+        <button type="button" class="filter-pill active" data-filter="all">全部 (26)</button>
+        <button type="button" class="filter-pill pill-new" data-filter="new">🆕 未練加料 (5)</button>
         <button type="button" class="filter-pill" data-filter="core">★ 必手寫核心</button>
         <button type="button" class="filter-pill" data-filter="trap">⚠ 觀念魔王</button>
         <button type="button" class="filter-pill" data-filter="quick">⚡ 口算快檢</button>
@@ -1117,7 +1199,7 @@ $$\frac{dx(t)}{dt} = -2y(t) + \delta(t), \qquad \frac{dy(t)}{dt} = 2x(t)$$
         <div class="card-head-left">
           <span class="prob-num">9.16</span>
           <span class="tier-pill tier-trap">⚠ 觀念魔王</span>
-          <h3 class="prob-title">高階微方極零對消與參數 $lpha$ 穩定區間</h3>
+          <h3 class="prob-title">高階微方極零對消與參數 $\alpha$ 穩定區間</h3>
         </div>
         <label class="done-check" title="標記已掌握">
           <input type="checkbox" class="mastery-cb" data-id="9.16">
@@ -1708,6 +1790,226 @@ $$X(z) = \frac{1 - \frac{1}{3}z^{-1}}{(1 - z^{-1})(1 + 2z^{-1})},\qquad |z| > 2$
       <div class="card-solution" hidden>
         <div class="step-row"><span class="step-badge">(a) $z^{-1}$ 形式</span><div class="step-body">$X(z) = \dfrac{2}{1-z^{-1}} - \dfrac{1}{1-\frac{1}{2}z^{-1}}\;(|z|>1) \implies x[n] = \mathbf{\left[2 - \left(\frac{1}{2}\right)^n\right]u[n]}$。</div></div>
 <div class="step-row"><span class="step-badge">(b) $z$ 形式</span><div class="step-body">寫成 $X(z) = \dfrac{z^2}{(z-\frac{1}{2})(z-1)}$。<span class='trap-txt'>關鍵技巧：展 $\dfrac{X(z)}{z}$ 再把 $z$ 乘回來！</span>$$\frac{X(z)}{z} = \frac{z}{(z-\frac{1}{2})(z-1)} = \frac{2}{z-1} - \frac{1}{z-\frac{1}{2}} \implies X(z) = \frac{2z}{z-1} - \frac{z}{z-\frac{1}{2}}$$對照 $\frac{z}{z-a}\leftrightarrow a^n u[n]$，同樣得 $x[n] = \left[2-(\frac{1}{2})^n\right]u[n]$ ✓。</div></div>
+      </div>
+    </article>
+
+    <article class="prob-card is-new" data-id="10.30" data-ch="10" data-tier="quick" data-part="p1" data-new="true">
+      <div class="card-head">
+        <div class="card-head-left">
+          <span class="prob-num">10.30</span>
+          <span class="new-pill">🆕 未練加料</span>
+          <span class="tier-pill tier-quick">⚡ 口算快檢</span>
+          <h3 class="prob-title">Z 轉換性質：平移、時間反轉與卷積 ROC 交集</h3>
+        </div>
+        <label class="done-check" title="標記已掌握">
+          <input type="checkbox" class="mastery-cb" data-id="10.30">
+          <span class="done-pill">已掌握</span>
+        </label>
+      </div>
+      <div class="card-prompt">
+        <div class="prompt-text">設 $y[n] = x_1[n+3] * x_2[-n+1]$，其中 $x_1[n]=(\frac{1}{2})^n u[n]$、$x_2[n]=(\frac{1}{3})^n u[n]$。利用 Z 轉換性質求 $Y(z)$ 及其 ROC。</div>
+        <div class="overlap-note">🔄 與 Ch.9 的 9.26 完全同構（改為 z-平面：反轉換 z⁻¹、ROC 取倒數）</div>
+        
+      </div>
+      <div class="card-actions">
+        <button type="button" class="toggle-sol-btn" aria-expanded="false">
+          <span class="btn-icon">▸</span> <span class="btn-label">展開詳解與解題步驟</span>
+        </button>
+      </div>
+      <div class="card-solution" hidden>
+        <div class="step-row"><span class="step-badge">Step 1</span><div class="step-body">$x_1[n+3] \leftrightarrow z^3 X_1(z) = \dfrac{z^3}{1-\frac{1}{2}z^{-1}}$，ROC：$\frac{1}{2} < |z| < \infty$（因乘 $z^3$ 不含無窮遠）。</div></div>
+<div class="step-row"><span class="step-badge">Step 2</span><div class="step-body"><span class='trap-txt'>先反轉再平移！</span>$x_2[-n] \leftrightarrow X_2(z^{-1}) = \dfrac{1}{1-\frac{1}{3}z}$，ROC 反轉為 $|z| < 3$。<br>接著 $x_2[-n+1] = x_2[-(n-1)]$（右移 $1$ 乘 $z^{-1}$）：$$x_2[-n+1] \leftrightarrow \frac{z^{-1}}{1-\frac{1}{3}z},\qquad 0 < |z| < 3$$</div></div>
+<div class="step-row"><span class="step-badge badge-emerald">結論</span><div class="step-body">卷積變相乘、ROC 取交集：$$Y(z) = \frac{z^2}{(1-\frac{1}{2}z^{-1})(1-\frac{1}{3}z)} = \frac{-3z^3}{(z-\frac{1}{2})(z-3)},\qquad \mathbf{\frac{1}{2} < |z| < 3}$$（與 9.26 同邏輯，快速口算確認 ROC 倒數反轉即可！）</div></div>
+      </div>
+    </article>
+
+    <article class="prob-card is-new" data-id="10.31" data-ch="10" data-tier="core" data-part="p1" data-new="true">
+      <div class="card-head">
+        <div class="card-head-left">
+          <span class="prob-num">10.31</span>
+          <span class="new-pill">🆕 未練加料</span>
+          <span class="tier-pill tier-core">★ 必手寫核心</span>
+          <h3 class="prob-title">由五項極零點與增益條件反建 $X(z)$ 與 ROC</h3>
+        </div>
+        <label class="done-check" title="標記已掌握">
+          <input type="checkbox" class="mastery-cb" data-id="10.31">
+          <span class="done-pill">已掌握</span>
+        </label>
+      </div>
+      <div class="card-prompt">
+        <div class="prompt-text">已知離散訊號 $x[n]$ 的 Z 轉換 $X(z)$ 滿足下列五個條件：<br>
+1. $x[n]$ 為<strong>實數</strong>且為<strong>右邊序列</strong>。<br>
+2. $X(z)$ 恰有兩個極點。 &nbsp; 3. $X(z)$ 在原點 $z=0$ 有兩個零點。<br>
+4. 有一個極點在 $z=\frac{1}{2}e^{j\pi/3}$。 &nbsp; 5. $X(1)=\frac{8}{3}$。<br>
+求 $X(z)$ 並標明其收斂域（ROC）。</div>
+        <div class="overlap-note">🔥 全新必練題型！由極零點條件＋DC 增益 X(1) 反建 X(z)</div>
+        <div class="diagram-box">
+<svg viewBox="0 0 320 205" class="diagram-svg" role="img" aria-label="Problem 10.31 Pole-Zero and ROC">
+  <rect x="4" y="4" width="312" height="197" rx="10" class="svg-panel"/>
+  <rect x="34" y="18" width="252" height="158" rx="8" fill="var(--emerald-soft)" opacity="0.55"/>
+  <circle cx="160" cy="98" r="36" fill="var(--card-bg)"/>
+  <circle cx="160" cy="98" r="72" fill="none" stroke="var(--indigo)" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <circle cx="160" cy="98" r="36" fill="none" class="dash-rose"/>
+  <line x1="160" y1="16" x2="160" y2="178" class="axis-main"/>
+  <line x1="48" y1="98" x2="272" y2="98" class="axis-main"/>
+  <circle cx="160" cy="98" r="5.5" fill="var(--card-bg)" stroke="var(--indigo)" stroke-width="2.2"/>
+  <text x="142" y="116" text-anchor="end" class="lbl indigo-txt">2個零點</text>
+  <g transform="translate(178,67)" class="pole-mark"><line x1="-4.5" y1="-4.5" x2="4.5" y2="4.5"/><line x1="-4.5" y1="4.5" x2="4.5" y2="-4.5"/></g>
+  <g transform="translate(178,129)" class="pole-mark"><line x1="-4.5" y1="-4.5" x2="4.5" y2="4.5"/><line x1="-4.5" y1="4.5" x2="4.5" y2="-4.5"/></g>
+  <text x="192" y="64" class="lbl rose-txt">½ e^(jπ/3)</text>
+  <text x="192" y="138" class="lbl rose-txt">½ e^(-jπ/3)</text>
+  <text x="242" y="42" class="lbl indigo-txt">|z|=1</text>
+  <text x="84" y="42" text-anchor="middle" class="lbl emerald-txt">ROC: |z| &gt; ½</text>
+  <text x="160" y="193" text-anchor="middle" class="lbl small-txt">實數共軛極點對 + 原點二重零點 ⇒ 穩定因果</text>
+</svg>
+</div>
+      </div>
+      <div class="card-actions">
+        <button type="button" class="toggle-sol-btn" aria-expanded="false">
+          <span class="btn-icon">▸</span> <span class="btn-label">展開詳解與解題步驟</span>
+        </button>
+      </div>
+      <div class="card-solution" hidden>
+        <div class="step-row"><span class="step-badge">Step 1</span><div class="step-body">由條件 1（實數）與 2、4：複數極點必成共軛對，故兩極點為 $z_1 = \frac{1}{2}e^{j\pi/3}$ 與 $z_2 = \frac{1}{2}e^{-j\pi/3}$！<br>分母多項式：$$(z - \tfrac{1}{2}e^{j\pi/3})(z - \tfrac{1}{2}e^{-j\pi/3}) = z^2 - 2(\tfrac{1}{2})\cos(\tfrac{\pi}{3})\,z + \tfrac{1}{4} = z^2 - \frac{1}{2}z + \frac{1}{4}$$</div></div>
+<div class="step-row"><span class="step-badge">Step 2</span><div class="step-body">由條件 3（原點有兩個零點）：分子為 $A z^2$（改寫成 $z^{-1}$ 即常數 $A$）：$$X(z) = \frac{Az^2}{z^2 - \frac{1}{2}z + \frac{1}{4}} = \frac{A}{1 - \frac{1}{2}z^{-1} + \frac{1}{4}z^{-2}}$$</div></div>
+<div class="step-row"><span class="step-badge">Step 3</span><div class="step-body">代入條件 5（$X(1)=\frac{8}{3}$）：$\dfrac{A}{1-\frac{1}{2}+\frac{1}{4}} = \dfrac{4A}{3} = \dfrac{8}{3} \implies \mathbf{A = 2}$。</div></div>
+<div class="step-row"><span class="step-badge badge-emerald">結論</span><div class="step-body">$\mathbf{X(z) = \dfrac{2z^2}{z^2-\frac{1}{2}z+\frac{1}{4}} = \dfrac{2}{1-\frac{1}{2}z^{-1}+\frac{1}{4}z^{-2}}}$；右邊序列且兩極點半徑皆為 $\frac{1}{2} \implies$ ROC 為 $\mathbf{|z| > \frac{1}{2}}$。</div></div>
+      </div>
+    </article>
+
+    <article class="prob-card is-new" data-id="10.33" data-ch="10" data-tier="core" data-part="p1" data-new="true">
+      <div class="card-head">
+        <div class="card-head-left">
+          <span class="prob-num">10.33</span>
+          <span class="new-pill">🆕 未練加料</span>
+          <span class="tier-pill tier-core">★ 必手寫核心</span>
+          <h3 class="prob-title">二階差分方程與複數極點 Z 轉換響應</h3>
+        </div>
+        <label class="done-check" title="標記已掌握">
+          <input type="checkbox" class="mastery-cb" data-id="10.33">
+          <span class="done-pill">已掌握</span>
+        </label>
+      </div>
+      <div class="card-prompt">
+        <div class="prompt-text">考慮因果 LTI 系統，其差分方程為 $y[n] - \frac{1}{2}y[n-1] + \frac{1}{4}y[n-2] = x[n]$。<br>
+<b>(a)</b> 求系統函數 $H(z)$ 與 ROC。<br>
+<b>(b)</b> 用 Z 轉換求輸入 $x[n]=(\frac{1}{2})^n u[n]$ 時的輸出 $y[n]$。</div>
+        <div class="overlap-note">🔥 全新必練計算！z 域複數共軛極點部分分式（與 10.31 同分母！）</div>
+        
+      </div>
+      <div class="card-actions">
+        <button type="button" class="toggle-sol-btn" aria-expanded="false">
+          <span class="btn-icon">▸</span> <span class="btn-label">展開詳解與解題步驟</span>
+        </button>
+      </div>
+      <div class="card-solution" hidden>
+        <div class="step-row"><span class="step-badge">(a)</span><div class="step-body">兩邊取 Z 轉換：$\mathbf{H(z) = \dfrac{1}{1-\frac{1}{2}z^{-1}+\frac{1}{4}z^{-2}}}$。極點與 10.31 相同，位於 $z=\frac{1}{2}e^{\pm j\pi/3}$，因果 ROC：$\mathbf{|z|>\frac{1}{2}}$。</div></div>
+<div class="step-row"><span class="step-badge">(b) 巧拆部分分式</span><div class="step-body">$X(z)=\dfrac{1}{1-\frac{1}{2}z^{-1}}\;(|z|>\frac{1}{2})$，故 $Y(z)=\dfrac{1}{(1-\frac{1}{2}z^{-1})(1-\frac{1}{2}z^{-1}+\frac{1}{4}z^{-2})},\;|z|>\frac{1}{2}$。<br><span class='trap-txt'>不必硬算複數留數！直接用實二次式拆開超快：</span>$$Y(z) = \frac{A}{1-\frac{1}{2}z^{-1}} + \frac{B + Cz^{-1}}{1-\frac{1}{2}z^{-1}+\frac{1}{4}z^{-2}} \implies \mathbf{Y(z) = \frac{1}{1-\frac{1}{2}z^{-1}} + \frac{\frac{1}{2}z^{-1}}{1-\frac{1}{2}z^{-1}+\frac{1}{4}z^{-2}}}$$（通分驗算：$(1-\frac{1}{2}z^{-1}+\frac{1}{4}z^{-2}) + \frac{1}{2}z^{-1}(1-\frac{1}{2}z^{-1}) = 1$，完美對消！）</div></div>
+<div class="step-row"><span class="step-badge badge-emerald">結論</span><div class="step-body">配對標準表 $r^n\sin(\omega_0 n)u[n] \leftrightarrow \dfrac{r\sin(\omega_0)z^{-1}}{1-2r\cos(\omega_0)z^{-1}+r^2z^{-2}}$（此處 $r=\frac{1}{2},\;\omega_0=\frac{\pi}{3} \Rightarrow r\sin\omega_0=\frac{\sqrt{3}}{4}$）：$$\frac{1}{2}z^{-1} = \frac{2}{\sqrt{3}}\left(\frac{\sqrt{3}}{4}z^{-1}\right) \implies \mathbf{y[n] = \left(\frac{1}{2}\right)^n \left[1 + \frac{2}{\sqrt{3}}\sin\!\left(\frac{\pi}{3}n\right)\right]u[n]}$$（代值驗算：$y[0]=1,\;y[1]=1,\;y[2]=\frac{1}{2},\;y[3]=\frac{1}{8},\;y[4]=0$，與原差分方程 100% 吻合 ✓！）</div></div>
+      </div>
+    </article>
+
+    <article class="prob-card is-new" data-id="10.34" data-ch="10" data-tier="core" data-part="p1" data-new="true">
+      <div class="card-head">
+        <div class="card-head-left">
+          <span class="prob-num">10.34</span>
+          <span class="new-pill">🆕 未練加料</span>
+          <span class="tier-pill tier-core">★ 必手寫核心</span>
+          <h3 class="prob-title">費氏（Fibonacci）差分方程：因果不穩定 vs 穩定非因果脈衝響應</h3>
+        </div>
+        <label class="done-check" title="標記已掌握">
+          <input type="checkbox" class="mastery-cb" data-id="10.34">
+          <span class="done-pill">已掌握</span>
+        </label>
+      </div>
+      <div class="card-prompt">
+        <div class="prompt-text">因果 LTI 系統滿足差分方程 $y[n] = y[n-1] + y[n-2] + x[n-1]$。<br>
+<b>(a)</b> 求系統函數 $H(z)=Y(z)/X(z)$，畫出極零圖並標示因果 ROC。<br>
+<b>(b)</b> 求該因果系統的單位脈衝響應 $h[n]$。<br>
+<b>(c)</b> 此系統不穩定；改求一個滿足同一個差分方程的<strong>穩定（非因果）</strong>脈衝響應 $h_{\text{stable}}[n]$。</div>
+        <div class="overlap-note">👑 本次加料頭號魔王！費氏系統：因果不穩定 vs 切換環狀 ROC 變穩定非因果</div>
+        <div class="diagram-box">
+<svg viewBox="0 0 560 195" class="diagram-svg" role="img" aria-label="Problem 10.34 Fibonacci Poles Causal vs Stable ROC">
+  <g transform="translate(0,0)">
+    <rect x="4" y="4" width="270" height="187" rx="10" class="svg-panel"/>
+    <text x="139" y="22" text-anchor="middle" class="lbl title-lbl">(a)(b) 因果 ROC：|z| &gt; 1.618（不穩定）</text>
+    <rect x="20" y="32" width="238" height="132" rx="7" fill="var(--rose-soft)" opacity="0.55"/>
+    <circle cx="139" cy="98" r="56" fill="var(--card-bg)"/>
+    <circle cx="139" cy="98" r="35" fill="none" stroke="var(--indigo)" stroke-width="1.6" stroke-dasharray="3,3"/>
+    <circle cx="139" cy="98" r="56" fill="none" class="dash-rose"/>
+    <line x1="139" y1="32" x2="139" y2="164" class="axis-main"/>
+    <line x1="28" y1="98" x2="250" y2="98" class="axis-main"/>
+    <circle cx="139" cy="98" r="4.5" fill="var(--card-bg)" stroke="var(--indigo)" stroke-width="2"/>
+    <g transform="translate(117,98)" class="pole-mark"><line x1="-4.5" y1="-4.5" x2="4.5" y2="4.5"/><line x1="-4.5" y1="4.5" x2="4.5" y2="-4.5"/></g>
+    <g transform="translate(195,98)" class="pole-mark"><line x1="-4.5" y1="-4.5" x2="4.5" y2="4.5"/><line x1="-4.5" y1="4.5" x2="4.5" y2="-4.5"/></g>
+    <text x="108" y="117" text-anchor="middle" class="lbl rose-txt">-0.618</text>
+    <text x="204" y="117" text-anchor="middle" class="lbl rose-txt">1.618</text>
+    <text x="164" y="70" class="lbl indigo-txt">|z|=1</text>
+    <text x="139" y="182" text-anchor="middle" class="lbl small-txt">不含 |z|=1 ⇒ 費氏數列發散</text>
+  </g>
+  <g transform="translate(284,0)">
+    <rect x="4" y="4" width="272" height="187" rx="10" class="svg-panel"/>
+    <text x="140" y="22" text-anchor="middle" class="lbl title-lbl">(c) 穩定 ROC：0.618 &lt; |z| &lt; 1.618</text>
+    <circle cx="140" cy="98" r="56" fill="var(--emerald-soft)" opacity="0.75" stroke="var(--rose)" stroke-width="1.6" stroke-dasharray="5,3"/>
+    <circle cx="140" cy="98" r="22" fill="var(--card-bg)" stroke="var(--rose)" stroke-width="1.6" stroke-dasharray="5,3"/>
+    <circle cx="140" cy="98" r="35" fill="none" stroke="var(--indigo)" stroke-width="1.8"/>
+    <line x1="140" y1="32" x2="140" y2="164" class="axis-main"/>
+    <line x1="28" y1="98" x2="252" y2="98" class="axis-main"/>
+    <circle cx="140" cy="98" r="4.5" fill="var(--card-bg)" stroke="var(--indigo)" stroke-width="2"/>
+    <g transform="translate(118,98)" class="pole-mark"><line x1="-4.5" y1="-4.5" x2="4.5" y2="4.5"/><line x1="-4.5" y1="4.5" x2="4.5" y2="-4.5"/></g>
+    <g transform="translate(196,98)" class="pole-mark"><line x1="-4.5" y1="-4.5" x2="4.5" y2="4.5"/><line x1="-4.5" y1="4.5" x2="4.5" y2="-4.5"/></g>
+    <text x="108" y="117" text-anchor="middle" class="lbl rose-txt">p₂(右邊)</text>
+    <text x="208" y="117" text-anchor="middle" class="lbl rose-txt">p₁(左邊)</text>
+    <text x="180" y="54" class="lbl emerald-txt">含 |z|=1 ✓</text>
+    <text x="140" y="182" text-anchor="middle" class="lbl emerald-txt">雙邊收斂（非因果但穩定）</text>
+  </g>
+</svg>
+</div>
+      </div>
+      <div class="card-actions">
+        <button type="button" class="toggle-sol-btn" aria-expanded="false">
+          <span class="btn-icon">▸</span> <span class="btn-label">展開詳解與解題步驟</span>
+        </button>
+      </div>
+      <div class="card-solution" hidden>
+        <div class="step-row"><span class="step-badge">(a)</span><div class="step-body">$H(z) = \dfrac{z^{-1}}{1 - z^{-1} - z^{-2}} = \dfrac{z}{z^2 - z - 1}$。<br>• <b>有限零點：</b>$z=0$（另有 1 個零點在無窮遠）。<br>• <b>極點：</b>$p_1 = \dfrac{1+\sqrt{5}}{2}\approx 1.618$（黃金比例），$p_2 = \dfrac{1-\sqrt{5}}{2}\approx -0.618$。<br>• <b>因果 ROC：</b>$\mathbf{|z| > \dfrac{1+\sqrt{5}}{2}}$（不含單位圓 $|z|=1 \implies$ <b>不穩定</b>！）。</div></div>
+<div class="step-row"><span class="step-badge">(b) 因果解</span><div class="step-body">部分分式（$p_1-p_2=\sqrt{5}$）：$$H(z) = \frac{z^{-1}}{(1-p_1 z^{-1})(1-p_2 z^{-1})} = \frac{1/\sqrt{5}}{1-p_1 z^{-1}} - \frac{1/\sqrt{5}}{1-p_2 z^{-1}}$$ROC 在兩極點外部 $\implies$ 兩項皆取右邊：$$\mathbf{h[n] = \frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^n - \left(\frac{1-\sqrt{5}}{2}\right)^n\right]u[n]}$$（數值為費氏數列 $0, 1, 1, 2, 3, 5, 8\dots$，隨 $n\to\infty$ 發散。）</div></div>
+<div class="step-row"><span class="step-badge">(c) 穩定非因果解</span><div class="step-body"><span class='trap-txt'>穩定必含單位圓 $|z|=1$！</span>因為 $|p_2|\approx 0.618 < 1 < |p_1|\approx 1.618$，唯一穩定的 ROC 是環狀區間：$$\mathbf{\frac{\sqrt{5}-1}{2} < |z| < \frac{1+\sqrt{5}}{2}}$$• 極點 $p_2$ 在 ROC <b>內側</b> $\to$ 右邊項：$-\dfrac{1}{\sqrt{5}}\left(\dfrac{1-\sqrt{5}}{2}\right)^n u[n]$。<br>• 極點 $p_1$ 在 ROC <b>外側</b> $\to$ <b>左邊項（記得加負號！）</b>：$-\dfrac{1}{\sqrt{5}}\left(\dfrac{1+\sqrt{5}}{2}\right)^n u[-n-1]$。<br>合併得 $\mathbf{h_{\text{stable}}[n] = -\dfrac{1}{\sqrt{5}}\left(\dfrac{1-\sqrt{5}}{2}\right)^n u[n] - \dfrac{1}{\sqrt{5}}\left(\dfrac{1+\sqrt{5}}{2}\right)^n u[-n-1]}$！</div></div>
+      </div>
+    </article>
+
+    <article class="prob-card is-new" data-id="10.44" data-ch="10" data-tier="trap" data-part="p1" data-new="true">
+      <div class="card-head">
+        <div class="card-head-left">
+          <span class="prob-num">10.44</span>
+          <span class="new-pill">🆕 未練加料</span>
+          <span class="tier-pill tier-trap">⚠ 觀念魔王</span>
+          <h3 class="prob-title">Z 轉換重要性質：一階差分、插零擴張與隔點抽取 $x[2n]$</h3>
+        </div>
+        <label class="done-check" title="標記已掌握">
+          <input type="checkbox" class="mastery-cb" data-id="10.44">
+          <span class="done-pill">已掌握</span>
+        </label>
+      </div>
+      <div class="card-prompt">
+        <div class="prompt-text">設 $x[n] \xleftrightarrow{\mathcal{Z}} X(z)$，以 $X(z)$ 表示下列各序列的 Z 轉換（並註明 ROC 變化）：
+<div class="subgrid">
+  <div><b>(a)</b> $\Delta x[n] = x[n] - x[n-1]$</div>
+  <div><b>(b)</b> $x_1[n] = \begin{cases} x[n/2], & n\text{ even}\\ 0, & n\text{ odd}\end{cases}$</div>
+  <div class="hl-sub"><b>★(c)</b> $x_1[n] = x[2n]$</div>
+</div></div>
+        <div class="overlap-note">🔥 (b) 重疊 5.11/6.40，但 (c) 的 x[2n] 推導技巧是 z 域新招必看！</div>
+        
+      </div>
+      <div class="card-actions">
+        <button type="button" class="toggle-sol-btn" aria-expanded="false">
+          <span class="btn-icon">▸</span> <span class="btn-label">展開詳解與解題步驟</span>
+        </button>
+      </div>
+      <div class="card-solution" hidden>
+        <div class="step-row"><span class="step-badge">(a) 一階差分</span><div class="step-body">線性＋平移：$\mathbf{(1 - z^{-1})X(z)}$；ROC 至少為 $\text{ROC}_X \cap \{z\neq 0\}$（若 $z=1$ 處極零對消，ROC 可能擴大）。</div></div>
+<div class="step-row"><span class="step-badge">(b) 插零擴張</span><div class="step-body">與 5.11 / 6.40 同構：$\sum_{k=-\infty}^\infty x[k]z^{-2k} = \mathbf{X(z^2)}$；原 ROC 若為 $R_1 < |z| < R_2$，新 ROC 變為 $\sqrt{R_1} < |z| < \sqrt{R_2}$。</div></div>
+<div class="step-row"><span class="step-badge badge-rose">★(c) 抽取 x[2n]</span><div class="step-body"><span class='trap-txt'>必背巧招！</span>先用篩選函數 $\dfrac{1+(-1)^n}{2}$ 保留偶數點、把奇數點歸零：$$g[n] = \frac{1+(-1)^n}{2}\,x[n] = \frac{1}{2}x[n] + \frac{1}{2}(-1)^n x[n]$$因 $(-1)^n x[n] \leftrightarrow X(-z)$，得 $G(z) = \dfrac{1}{2}[X(z)+X(-z)]$。<br>又 $g[n]$ 正好就是 $x_1[n]=x[2n]$ 插零後的版本（即 $G(z)=X_1(z^2)$）！令 $z \to z^{1/2}$ 即得：$$\mathbf{X_1(z) = \frac{1}{2}\left[X\!\left(z^{1/2}\right) + X\!\left(-z^{1/2}\right)\right]}$$（原 ROC $R_1 < |z| < R_2 \implies$ 新 ROC 變平方 $R_1^2 < |z| < R_2^2$；可直接拿 $x[n]=a^n u[n] \Rightarrow x[2n]=a^{2n}u[n]$ 秒驗證！）</div></div>
       </div>
     </article>
     </div>
@@ -2388,7 +2690,7 @@ $$H(e^{j\omega}) = \frac{-12 + 5e^{-j\omega}}{12 - 7e^{-j\omega} + e^{-j2\omega}
         <div class="card-head-left">
           <span class="prob-num">6.24</span>
           <span class="tier-pill tier-trap">⚠ 觀念魔王</span>
-          <h3 class="prob-title">由群延遲 $	au(\omega)$ 反推 $h(t)$ 與實數唯一性討論</h3>
+          <h3 class="prob-title">由群延遲 $\tau(\omega)$ 反推 $h(t)$ 與實數唯一性討論</h3>
         </div>
         <label class="done-check" title="標記已掌握">
           <input type="checkbox" class="mastery-cb" data-id="6.24">
@@ -2908,26 +3210,26 @@ $$x_r(t) = \sum_{n=-\infty}^\infty x(nT)\frac{\sin\!\left[\frac{\pi}{T}(t-nT)\ri
       </div>
     </article>
 
-    <article class="mock-card" data-q="Q2" data-max="10">
+    <article class="mock-card" data-q="Q2" data-max="8">
       <div class="card-head">
         <div class="card-head-left">
           <span class="prob-num mock-num">Q2</span>
-          <span class="tier-pill tier-core">10 分</span>
+          <span class="tier-pill tier-core">8 分</span>
           <span class="src-tag">對應 5.22(c)(h)</span>
           <h3 class="prob-title">半取樣延遲反 DTFT ＋ 有限等比級數</h3>
         </div>
         <div class="score-input-wrap no-print">
-          <label>自評 <input type="number" class="score-input" min="0" max="10" step="0.5" placeholder="0" data-q="Q2"> / 10</label>
+          <label>自評 <input type="number" class="score-input" min="0" max="8" step="0.5" placeholder="0" data-q="Q2"> / 8</label>
         </div>
       </div>
       <div class="card-prompt">
         <div class="prompt-text">求下列兩個 DTFT 對應的時域訊號 $x[n]$：<br>
-<b>(1)</b> $X(e^{j\omega}) = e^{-j\omega/2},\;-\pi<\omega<\pi$（5 分）<br>
-<b>(2)</b> $X(e^{j\omega}) = \dfrac{1-(\frac{1}{3})^6 e^{-j6\omega}}{1-\frac{1}{3}e^{-j\omega}}$（5 分）</div>
+<b>(1)</b> $X(e^{j\omega}) = e^{-j\omega/2},\;-\pi<\omega<\pi$（4 分）<br>
+<b>(2)</b> $X(e^{j\omega}) = \dfrac{1-(\frac{1}{3})^6 e^{-j6\omega}}{1-\frac{1}{3}e^{-j\omega}}$（4 分）</div>
         
       </div>
       <div class="print-scratchpad" aria-hidden="true">
-        <div class="scratch-label">作答區（Q2｜10 分）</div>
+        <div class="scratch-label">作答區（Q2｜8 分）</div>
       </div>
       <div class="card-actions no-print">
         <button type="button" class="toggle-sol-btn" aria-expanded="false">
@@ -2940,21 +3242,21 @@ $$x_r(t) = \sum_{n=-\infty}^\infty x(nT)\frac{\sin\!\left[\frac{\pi}{T}(t-nT)\ri
       </div>
     </article>
 
-    <article class="mock-card" data-q="Q3" data-max="12">
+    <article class="mock-card" data-q="Q3" data-max="10">
       <div class="card-head">
         <div class="card-head-left">
           <span class="prob-num mock-num">Q3</span>
-          <span class="tier-pill tier-core">12 分</span>
+          <span class="tier-pill tier-core">10 分</span>
           <span class="src-tag">對應 6.22(c) + 6.24</span>
           <h3 class="prob-title">低通微分器篩諧波 ＋ 群延遲唯一性</h3>
         </div>
         <div class="score-input-wrap no-print">
-          <label>自評 <input type="number" class="score-input" min="0" max="12" step="0.5" placeholder="0" data-q="Q3"> / 12</label>
+          <label>自評 <input type="number" class="score-input" min="0" max="10" step="0.5" placeholder="0" data-q="Q3"> / 10</label>
         </div>
       </div>
       <div class="card-prompt">
-        <div class="prompt-text"><b>(1)</b> 週期 $1$ 的半波整流正弦波（如 Fig P6.22(b)）輸入低通微分器 $H(j\omega)=\frac{j\omega}{3\pi}\;(|\omega|\le 3\pi)$，求輸出 $y(t)$（6 分）。<br>
-<b>(2)</b> 低通濾波器 $|H(j\omega)|=1\;(|\omega|\le 200\pi)$ 且群延遲 $\tau(\omega)=\frac{5}{2}$：若 $h(t)$ 為實數求 $h(t)$；若未指定實數是否唯一？（6 分）</div>
+        <div class="prompt-text"><b>(1)</b> 週期 $1$ 的半波整流正弦波（如 Fig P6.22(b)）輸入低通微分器 $H(j\omega)=\frac{j\omega}{3\pi}\;(|\omega|\le 3\pi)$，求輸出 $y(t)$（5 分）。<br>
+<b>(2)</b> 低通濾波器 $|H(j\omega)|=1\;(|\omega|\le 200\pi)$ 且群延遲 $\tau(\omega)=\frac{5}{2}$：若 $h(t)$ 為實數求 $h(t)$；若未指定實數是否唯一？（5 分）</div>
         <div class="diagram-box">
 <svg viewBox="0 0 600 185" class="diagram-svg" role="img" aria-label="Figure P6.22 Lowpass Differentiator and Half-Wave Sine">
   <g transform="translate(0,0)">
@@ -2997,7 +3299,7 @@ $$x_r(t) = \sum_{n=-\infty}^\infty x(nT)\frac{\sin\!\left[\frac{\pi}{T}(t-nT)\ri
 </div>
       </div>
       <div class="print-scratchpad" aria-hidden="true">
-        <div class="scratch-label">作答區（Q3｜12 分）</div>
+        <div class="scratch-label">作答區（Q3｜10 分）</div>
       </div>
       <div class="card-actions no-print">
         <button type="button" class="toggle-sol-btn" aria-expanded="false">
@@ -3010,21 +3312,21 @@ $$x_r(t) = \sum_{n=-\infty}^\infty x(nT)\frac{\sin\!\left[\frac{\pi}{T}(t-nT)\ri
       </div>
     </article>
 
-    <article class="mock-card" data-q="Q4" data-max="12">
+    <article class="mock-card" data-q="Q4" data-max="10">
       <div class="card-head">
         <div class="card-head-left">
           <span class="prob-num mock-num">Q4</span>
-          <span class="tier-pill tier-core">12 分</span>
+          <span class="tier-pill tier-core">10 分</span>
           <span class="src-tag">對應 7.23</span>
           <h3 class="prob-title">正負交替脈衝串取樣與重建系統</h3>
         </div>
         <div class="score-input-wrap no-print">
-          <label>自評 <input type="number" class="score-input" min="0" max="12" step="0.5" placeholder="0" data-q="Q4"> / 12</label>
+          <label>自評 <input type="number" class="score-input" min="0" max="10" step="0.5" placeholder="0" data-q="Q4"> / 10</label>
         </div>
       </div>
       <div class="card-prompt">
         <div class="prompt-text">如 Fig P7.23，以正負交替脈衝串 $p(t)=\sum_n(-1)^n\delta(t-n\Delta)$ 對頻寬 $\omega_M$ 之 $x(t)$ 取樣得 $x_p(t)$，再經帶通濾波器 $H(j\omega)$（$\frac{\pi}{\Delta}<|\omega|<\frac{3\pi}{\Delta}$）得 $y(t)$。<br>
-<b>(1)</b> 說明 $X_p(j\omega)$ 與 $Y(j\omega)$ 的頻譜位置（4 分）；<b>(2)</b> 設計從 $y(t)$ 還原 $x(t)$ 的系統（5 分）；<b>(3)</b> 求不混疊之最大 $\Delta$（3 分）。</div>
+<b>(1)</b> 說明 $X_p(j\omega)$ 與 $Y(j\omega)$ 的頻譜位置（3 分）；<b>(2)</b> 設計從 $y(t)$ 還原 $x(t)$ 的系統（4 分）；<b>(3)</b> 求不混疊之最大 $\Delta$（3 分）。</div>
         <div class="diagram-box">
 <svg viewBox="0 0 600 175" class="diagram-svg" role="img" aria-label="Figure P7.23 Alternating Impulse Train Sampling">
   <g transform="translate(0,0)">
@@ -3072,7 +3374,7 @@ $$x_r(t) = \sum_{n=-\infty}^\infty x(nT)\frac{\sin\!\left[\frac{\pi}{T}(t-nT)\ri
 </div>
       </div>
       <div class="print-scratchpad" aria-hidden="true">
-        <div class="scratch-label">作答區（Q4｜12 分）</div>
+        <div class="scratch-label">作答區（Q4｜10 分）</div>
       </div>
       <div class="card-actions no-print">
         <button type="button" class="toggle-sol-btn" aria-expanded="false">
@@ -3085,16 +3387,16 @@ $$x_r(t) = \sum_{n=-\infty}^\infty x(nT)\frac{\sin\!\left[\frac{\pi}{T}(t-nT)\ri
       </div>
     </article>
 
-    <article class="mock-card" data-q="Q5" data-max="12">
+    <article class="mock-card" data-q="Q5" data-max="10">
       <div class="card-head">
         <div class="card-head-left">
           <span class="prob-num mock-num">Q5</span>
-          <span class="tier-pill tier-core">12 分</span>
+          <span class="tier-pill tier-core">10 分</span>
           <span class="src-tag">對應 7.26</span>
           <h3 class="prob-title">直接帶通取樣最大週期與重建濾波器</h3>
         </div>
         <div class="score-input-wrap no-print">
-          <label>自評 <input type="number" class="score-input" min="0" max="12" step="0.5" placeholder="0" data-q="Q5"> / 12</label>
+          <label>自評 <input type="number" class="score-input" min="0" max="10" step="0.5" placeholder="0" data-q="Q5"> / 10</label>
         </div>
       </div>
       <div class="card-prompt">
@@ -3132,7 +3434,7 @@ $$x_r(t) = \sum_{n=-\infty}^\infty x(nT)\frac{\sin\!\left[\frac{\pi}{T}(t-nT)\ri
 </div>
       </div>
       <div class="print-scratchpad" aria-hidden="true">
-        <div class="scratch-label">作答區（Q5｜12 分）</div>
+        <div class="scratch-label">作答區（Q5｜10 分）</div>
       </div>
       <div class="card-actions no-print">
         <button type="button" class="toggle-sol-btn" aria-expanded="false">
@@ -3214,25 +3516,25 @@ $$x_r(t) = \sum_{n=-\infty}^\infty x(nT)\frac{\sin\!\left[\frac{\pi}{T}(t-nT)\ri
       </div>
     </article>
 
-    <article class="mock-card" data-q="Q7" data-max="12">
+    <article class="mock-card" data-q="Q7" data-max="10">
       <div class="card-head">
         <div class="card-head-left">
           <span class="prob-num mock-num">Q7</span>
-          <span class="tier-pill tier-core">12 分</span>
+          <span class="tier-pill tier-core">10 分</span>
           <span class="src-tag">對應 9.47</span>
           <h3 class="prob-title">全通系統多重輸入與穩定逆系統驗證</h3>
         </div>
         <div class="score-input-wrap no-print">
-          <label>自評 <input type="number" class="score-input" min="0" max="12" step="0.5" placeholder="0" data-q="Q7"> / 12</label>
+          <label>自評 <input type="number" class="score-input" min="0" max="10" step="0.5" placeholder="0" data-q="Q7"> / 10</label>
         </div>
       </div>
       <div class="card-prompt">
         <div class="prompt-text">$y(t)=e^{-2t}u(t)$ 為因果全通系統 $H(s)=\frac{s-1}{s+1}$ 之輸出。<br>
-<b>(1)</b> 寫出兩個合法輸入 $x(t)$（4 分）；<b>(2)</b> 求穩定逆濾波器 $h_{\text{inv}}(t)$ 使 $y*h_{\text{inv}}=x$ 且 $x$ 絕對可積，並以直接卷積驗證（8 分）。</div>
+<b>(1)</b> 寫出兩個合法輸入 $x(t)$（4 分）；<b>(2)</b> 求穩定逆濾波器 $h_{\text{inv}}(t)$ 使 $y*h_{\text{inv}}=x$ 且 $x$ 絕對可積，並以直接卷積驗證（6 分）。</div>
         
       </div>
       <div class="print-scratchpad" aria-hidden="true">
-        <div class="scratch-label">作答區（Q7｜12 分）</div>
+        <div class="scratch-label">作答區（Q7｜10 分）</div>
       </div>
       <div class="card-actions no-print">
         <button type="button" class="toggle-sol-btn" aria-expanded="false">
@@ -3276,25 +3578,25 @@ $$x_r(t) = \sum_{n=-\infty}^\infty x(nT)\frac{\sin\!\left[\frac{\pi}{T}(t-nT)\ri
       </div>
     </article>
 
-    <article class="mock-card" data-q="Q9" data-max="12">
+    <article class="mock-card" data-q="Q9" data-max="10">
       <div class="card-head">
         <div class="card-head-left">
           <span class="prob-num mock-num">Q9</span>
-          <span class="tier-pill tier-core">12 分</span>
-          <span class="src-tag">對應 10.22(d) + 10.25</span>
-          <h3 class="prob-title">左邊阻尼餘弦 Z 轉換 ＋ 雙法部分分式</h3>
+          <span class="new-pill">🆕 未練必考</span>
+          <span class="tier-pill tier-core">10 分</span>
+          <span class="src-tag">對應 10.31 + 10.33</span>
+          <h3 class="prob-title">極零點反建 $X(z)$ ＋ 複數極點系統響應</h3>
         </div>
         <div class="score-input-wrap no-print">
-          <label>自評 <input type="number" class="score-input" min="0" max="12" step="0.5" placeholder="0" data-q="Q9"> / 12</label>
+          <label>自評 <input type="number" class="score-input" min="0" max="10" step="0.5" placeholder="0" data-q="Q9"> / 10</label>
         </div>
       </div>
       <div class="card-prompt">
-        <div class="prompt-text"><b>(1)</b> 求 $x[n]=4^n\cos(\frac{2\pi}{6}n+\frac{\pi}{4})u[-n-1]$ 的閉式 Z 轉換與 ROC，並判 DTFT 是否存在（6 分）。<br>
-<b>(2)</b> 對右邊序列 $X(z)=\frac{1}{(1-\frac{1}{2}z^{-1})(1-z^{-1})}$，分別用 $z^{-1}$ 形式與 $z$ 形式做部分分式求 $x[n]$（6 分）。</div>
-        
+        <div class="prompt-text"><b>(1)</b> 實數右邊序列 $x[n]$ 恰有兩極點（其一在 $\frac{1}{2}e^{j\pi/3}$）、原點兩零點、且 $X(1)=\frac{8}{3}$，求 $X(z)$ 與 ROC（4 分）。<br>
+<b>(2)</b> 因果系統 $y[n]-\frac{1}{2}y[n-1]+\frac{1}{4}y[n-2]=x[n]$，當輸入 $x[n]=(\frac{1}{2})^n u[n]$ 時，用 Z 轉換求 $y[n]$（6 分）。</div>
       </div>
       <div class="print-scratchpad" aria-hidden="true">
-        <div class="scratch-label">作答區（Q9｜12 分）</div>
+        <div class="scratch-label">作答區（Q9｜10 分）</div>
       </div>
       <div class="card-actions no-print">
         <button type="button" class="toggle-sol-btn" aria-expanded="false">
@@ -3302,8 +3604,39 @@ $$x_r(t) = \sum_{n=-\infty}^\infty x(nT)\frac{\sin\!\left[\frac{\pi}{T}(t-nT)\ri
         </button>
       </div>
       <div class="card-solution no-print" hidden>
-        <div class="step-row"><span class="step-badge badge-emerald">參考答案</span><div class="step-body">(1) $\dfrac{-\frac{\sqrt{2}}{2}+4\cos(\frac{\pi}{12})z^{-1}}{1-4z^{-1}+16z^{-2}},\;|z|<4$（存在） &nbsp;|&nbsp; (2) $\left[2-(\frac{1}{2})^n\right]u[n]$</div></div>
-        <div class="step-row"><span class="step-badge badge-rose">給分標準</span><div class="step-body">(1) ROC $|z|<4$、DTFT 存在（2 分），閉式結果 $\frac{-\frac{\sqrt{2}}{2}+4\cos(\frac{\pi}{12})z^{-1}}{1-4z^{-1}+16z^{-2}}$（4 分）；(2) 兩法皆算出 $[2-(\frac{1}{2})^n]u[n]$ 且 $z$ 形式正確展 $X(z)/z$（6 分）。</div></div>
+        <div class="step-row"><span class="step-badge badge-emerald">參考答案</span><div class="step-body">(1) $X(z)=\dfrac{2z^2}{z^2-\frac{1}{2}z+\frac{1}{4}},\;|z|>\frac{1}{2}$ &nbsp;|&nbsp; (2) $y[n]=\left(\frac{1}{2}\right)^n\left[1+\frac{2}{\sqrt{3}}\sin\!\left(\frac{\pi}{3}n\right)\right]u[n]$</div></div>
+        <div class="step-row"><span class="step-badge badge-rose">給分標準</span><div class="step-body">(1) 補齊共軛極點並求得 $A=2$、ROC $|z|>\frac{1}{2}$（4 分）；(2) 正確拆出 $\frac{1}{1-\frac{1}{2}z^{-1}}+\frac{\frac{1}{2}z^{-1}}{1-\frac{1}{2}z^{-1}+\frac{1}{4}z^{-2}}$（3 分）並配出 $\frac{2}{\sqrt{3}}\sin(\frac{\pi}{3}n)$（3 分）。</div></div>
+      </div>
+    </article>
+
+    <article class="mock-card" data-q="Q10" data-max="12">
+      <div class="card-head">
+        <div class="card-head-left">
+          <span class="prob-num mock-num">Q10</span>
+          <span class="new-pill">🆕 未練魔王</span>
+          <span class="tier-pill tier-core">12 分</span>
+          <span class="src-tag">對應 10.34 + 10.44(c)</span>
+          <h3 class="prob-title">費氏系統因果 vs 穩定 ROC ＋ 抽取 $x[2n]$ 推導</h3>
+        </div>
+        <div class="score-input-wrap no-print">
+          <label>自評 <input type="number" class="score-input" min="0" max="12" step="0.5" placeholder="0" data-q="Q10"> / 12</label>
+        </div>
+      </div>
+      <div class="card-prompt">
+        <div class="prompt-text"><b>(1)</b> 差分方程 $y[n]=y[n-1]+y[n-2]+x[n-1]$：求 $H(z)$ 與極零點、因果脈衝響應 $h[n]$，並改求滿足同方程之<strong>穩定（非因果）</strong>脈衝響應 $h_{\text{stable}}[n]$（8 分）。<br>
+<b>(2)</b> 已知 $x[n]\leftrightarrow X(z)$，推導 $x_1[n]=x[2n]$ 之 Z 轉換（以 $X(z)$ 表示）（4 分）。</div>
+      </div>
+      <div class="print-scratchpad" aria-hidden="true">
+        <div class="scratch-label">作答區（Q10｜12 分）</div>
+      </div>
+      <div class="card-actions no-print">
+        <button type="button" class="toggle-sol-btn" aria-expanded="false">
+          <span class="btn-icon">▸</span> <span class="btn-label">核對答案與配分標準</span>
+        </button>
+      </div>
+      <div class="card-solution no-print" hidden>
+        <div class="step-row"><span class="step-badge badge-emerald">參考答案</span><div class="step-body">(1) $H(z)=\dfrac{z}{z^2-z-1}$；因果 $h[n]=\frac{1}{\sqrt{5}}(p_1^n-p_2^n)u[n]$；穩定 $h_{\text{stable}}[n]=-\frac{1}{\sqrt{5}}p_2^n u[n]-\frac{1}{\sqrt{5}}p_1^n u[-n-1]$（$\frac{\sqrt{5}-1}{2}<|z|<\frac{1+\sqrt{5}}{2}$）<br>(2) $X_1(z)=\dfrac{1}{2}[X(z^{1/2})+X(-z^{1/2})]$</div></div>
+        <div class="step-row"><span class="step-badge badge-rose">給分標準</span><div class="step-body">(1) 求對極點 $p_{1,2}=\frac{1\pm\sqrt{5}}{2}$ 與因果 $h[n]$（4 分），選對環狀 ROC 並給左邊項 $p_1$ 加上負號（4 分）；(2) 利用 $\frac{1+(-1)^n}{2}x[n]$ 推導出 $\frac{1}{2}[X(z^{1/2})+X(-z^{1/2})]$（4 分）。</div></div>
       </div>
     </article>
     </div>
@@ -3311,7 +3644,7 @@ $$x_r(t) = \sum_{n=-\infty}^\infty x(nT)\frac{\sin\!\left[\frac{\pi}{T}(t-nT)\ri
 
   <!-- ==================== TAB 5: CHEATSHEET ==================== -->
   <section id="tab-cheatsheet" class="tab-panel">
-    <h2 style="margin:0 0 12px;font-size:18px;font-weight:800;">🚨 考前 10 分鐘必掃：6 大高頻扣分陷阱</h2>
+    <h2 style="margin:0 0 12px;font-size:18px;font-weight:800;">🚨 考前 10 分鐘必掃：7 大高頻扣分陷阱（含新加料）</h2>
     <div class="trap-grid">
       <div class="trap-card">
         <h4>1. 先因式分解檢查極零點對消</h4>
@@ -3332,6 +3665,10 @@ $$x_r(t) = \sum_{n=-\infty}^\infty x(nT)\frac{\sin\!\left[\frac{\pi}{T}(t-nT)\ri
       <div class="trap-card">
         <h4>5. 卷積頻寬取小 vs 臨界點失真</h4>
         <p>時域卷積＝頻域相乘，頻寬取 $\min(\omega_1,\omega_2)$（<b>7.22</b>）；$\sin(5\pi t)$ 在 $\omega_s=2\omega_{\max}$ 時踩零點會全滅（<b>7.8</b>）。</p>
+      </div>
+      <div class="trap-card" style="border-top-color:#7C3AED;">
+        <h4 style="color:#7C3AED;">7. 🆕 Z 域反轉、穩定環狀 ROC 與 $x[2n]$</h4>
+        <p>$x[-n]\leftrightarrow X(z^{-1})$ 且 ROC 取倒數（<b>10.30</b>）；因果不穩定系統改選含 $|z|=1$ 的環狀 ROC，外側極點變左邊記得加負號（<b>10.34</b>）；$x[2n]\leftrightarrow\frac{1}{2}[X(z^{1/2})+X(-z^{1/2})]$（<b>10.44</b>）。</p>
       </div>
       <div class="trap-card">
         <h4>6. 帶通取樣別忘 $2\,\text{Re}\{\cdot\}$</h4>
@@ -3453,7 +3790,7 @@ $$x_r(t) = \sum_{n=-\infty}^\infty x(nT)\frac{\sin\!\left[\frac{\pi}{T}(t-nT)\ri
   // 4. Mastery Checkboxes & Progress Sync
   let doneMap = {};
   try { doneMap = JSON.parse(localStorage.getItem(STORAGE_DONE) || "{}"); } catch (e) {}
-  const chTotals = { "5": 12, "6": 7, "7": 8, "9": 14, "10": 7 };
+  const chTotals = { "5": 12, "6": 7, "7": 8, "9": 14, "10": 12 };
 
   function updateProgressUI() {
     const cards = document.querySelectorAll(".prob-card");
@@ -3501,6 +3838,7 @@ $$x_r(t) = \sum_{n=-\infty}^\infty x(nT)\frac{\sin\!\left[\frac{\pi}{T}(t-nT)\ri
       if (flt === "core" || flt === "trap" || flt === "quick") ok = card.dataset.tier === flt;
       else if (flt.startsWith("ch")) ok = card.dataset.ch === flt.slice(2);
       else if (flt === "todo") ok = !card.classList.contains("is-done");
+      else if (flt === "new") ok = card.dataset.new === "true";
       if (ok && q) {
         const hay = (card.dataset.id + " " + card.textContent).toLowerCase();
         ok = hay.includes(q);
